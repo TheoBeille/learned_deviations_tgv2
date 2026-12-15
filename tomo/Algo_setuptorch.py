@@ -151,7 +151,7 @@ def get_setup(size, n_angles=180, seed=0, noise_level=0.0, device=None,
 class Params:
 
     def __init__(self, lam0=0.9, beta_bar=None, gamma0=400, alpha1=0.00025,
-                 alpha2=0.00025, zeta=0.9, size=128, primal_step=1.75, lam_exponent=0.3):
+                 alpha2=0.00025, zeta=0.9, size=128, primal_step=1.75, lam_exponent=0.0):
         self.lam0 = lam0
         self.lam_exponent = lam_exponent    # e in lam_n = lam0 * (1 + n)^e, 0 <= e <= 1
         # Step tau of the primal update in the preconditioned resolvent (the

@@ -9,3 +9,5 @@ idc-index               # downloading the Mayo dataset (mayo_download.py)
 
 # astra-toolbox (GPU ray transform) is best installed with conda:
 #   conda install -c astra-toolbox astra-toolbox
+scipy                   # lp/: optimal values with HiGHS
+torch_geometric         # lp/: graph neural network

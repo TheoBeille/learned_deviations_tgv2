@@ -14,8 +14,8 @@ checkpoints/
 references/
 
 # Local datasets and generated caches
-data/mayo_data/
-data/mayo_cache_512/
+tomo/data/mayo_data/
+tomo/data/mayo_cache_512/
 *.npy
 
 # Large model weights
